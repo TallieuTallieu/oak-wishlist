@@ -12,7 +12,7 @@
   "license": "proprietary",
   "require": {
     "php": "^8.4",
-    "tallieutallieu/dry": "^4.6.2",
+    "tallieutallieu/dry": "^4.6.2 || ^5.1",
     "tallieutallieu/dry-dbi": "^3.13.3",
     "tallieutallieu/oak": "^4.3.0",
     "tallieutallieu/dry-internal-api": "^4.0.0"
@@ -34,7 +34,7 @@
   "repositories": [
     {
       "type": "vcs",
-      "url": "git@bitbucket.org:tallieu/dry3.git"
+      "url": "git@ssh.bitbucket.org:tallieu/dry3.git"
     }
   ],
   "scripts": {
